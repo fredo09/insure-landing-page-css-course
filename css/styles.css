@@ -1,0 +1,246 @@
+:root {
+	/* Breakpoint sizes */
+	--break-point-size-mobile: 375px;
+	--break-point-size-desktop: 1440px;
+
+	/* Font Size */
+	--font-size: 16px;
+
+	/* Colors */
+	--primary-color-blue-950:hsl(256, 26%, 20%);
+	--primary-color-blue-500:hsl(216, 30%, 68%);
+
+	/* Neutral */
+	--neutral-color-gray-950:hsl(270, 9%, 17%);
+	--neutral-color-gray-700:hsl(273, 4%, 51%);
+	--neutral-color-gray-50:hsl(0, 0%, 98%);
+
+	/* Dark Violed */
+	--dark-violed-color: hsl(256, 26%, 20%);
+
+	/* Defaults color */
+	--default-color-white: hsl(0, 0%, 100%);
+
+	/* Tipografia */
+	--typography-font-headings: 'DM Serif Display', serif;
+
+	/* Padding Container */
+	--padding-container: 80px 0;
+}
+
+* {
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Karla', sans-serif;
+}
+
+.container {
+	/* siempre sera el width del 90% y que no rebase del 1200px */
+	max-width: 1200px;
+	width: 90%;
+	overflow: hidden;
+	margin: 0 auto;
+	padding: var(--padding-container);
+}
+
+.hero {
+	--padding-container: 0;
+	background-color: var(--dark-violed-color);
+	color: var(--default-color-white);
+}
+
+.nav {
+	background-color: var(--default-color-white);
+}
+
+.nav__container {
+	height: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.nav__links {
+	display: none;
+}
+
+.nav__icon, .nav__logo {
+	/* quita un poco de margin a los elementos */
+	display: block;
+}
+
+.hero__main {
+	width: 100%;
+}
+
+/* hero images */
+.hero__main::before {
+	content: "";
+	display: block;
+	height: 370px;
+	width: 100%;
+	background-image: url(../images/image-intro-mobile.jpg);
+	background-size: cover;
+	background-position: center;
+}
+
+/* hero texts */
+.hero__texts {
+	width: 90%;
+	margin: 0 auto;
+	padding: 80px 0;
+	text-align: center;
+}
+
+.title {
+	font-family: var(--typography-font-headings);
+	letter-spacing: 3px;
+	font-size: 2.5rem;
+}
+
+.hero__paragraph {
+	line-height: 1.5;
+	margin-top: 1em;
+}
+
+.cta {
+	display: inline-block;
+	margin-top: 1.5em;
+	text-decoration: none;
+	border: 1px solid var(--default-color-white);
+	color: var(--default-color-white);
+	padding: .8em 2.2em;
+}
+
+/* section different */
+
+.different {
+	text-align: center;
+}
+
+.title--different {
+	position: relative;
+	padding-top: 30px;
+}
+
+.title--different::before {
+	content: "";
+	background-color: var(--dark-violed-color);
+	height: 1px;
+	width: 120px;
+	display: block;
+	margin: 0 auto;
+	position: absolute;
+	right: 0;
+	left: 0;
+	top: -5px;
+}
+
+.different__items {
+	margin-top: 3.5em;
+	display: flex;
+	gap: 3em;
+	flex-direction: column;
+}
+
+.different__icon {
+	display: block;
+	margin: 0 auto;
+	margin-bottom: 2em
+}
+
+.different__title {
+	font-family: var(--typography-font-headings);
+	font-size: 1.5rem;
+	letter-spacing: 3px;
+}
+
+.different__paragraph {
+	line-height: 1.5;
+	margin-top: 1em;
+	color: var(--neutral-color-gray-700);
+}
+
+/* find section */
+.find {
+	padding: 80px 0;
+	--padding-container: 60px 30px;
+}
+
+.find__container {
+	position: relative;
+	background-color: var(--dark-violed-color);
+	color: var(--default-color-white);
+	text-align: center;
+	z-index: 1;
+}
+
+/* poner las lineas "waves" para la seccion find */
+.find__container::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 50%;
+	height: 100%;
+	background-image: url(../images/bg-pattern-how-we-work-mobile.svg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	z-index: -1;
+}
+
+/* footer */
+.footer {
+	background-color: var(--neutral-color-gray-50);
+}
+
+.footer__brand {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5em;
+	padding-bottom: 2.5em;
+	margin-bottom:2.5em;
+
+	border-bottom : 1px solid var(--neutral-color-gray-700);
+}
+
+.footer__logo {
+	display: block;
+}
+
+.footer__media {
+	display: flex;
+	gap: 1em;
+	justify-content: center;
+	align-items: center;
+}
+
+.footer__navigation {
+	display: flex;
+	gap: 3em;
+	flex-direction: column;
+}
+
+.footer__nav {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5em;
+}
+
+.footer__link {
+	text-decoration: none;
+	color: var(--dark-violed-color);
+	text-transform: uppercase;
+}
+
+.footer__link--first {
+	margin-bottom: 1em;
+	color: var(--neutral-color-gray-700);
+}
+
+

@@ -314,6 +314,66 @@ body {
 	}
 
 	/* different  section*/
+
+	.different {
+		text-align: left;
+	}
+
+	.title--different::before {
+		margin: 0;
+	}
+
+	.different__item {
+		flex: 1;
+	}
+
+	.different__items {
+		flex-direction: row;
+		gap: 2em;
+	}
+
+	.different__icon {
+		margin-left: 0;
+	}
+
+	/* find section desktop */
+
+	.find {
+		--padding-container: 60px;
+	}
+
+	.find__container {
+		display: flex;
+		text-align: left;
+		justify-content: space-between;
+		align-items: center;
+	
+	}
+
+	/* poner las lineas "waves" para la seccion find */
+	.find__container::before {
+		background-image: url(../images/bg-pattern-how-we-work-desktop.svg);
+	}
+
+	.title__find {
+		width: 60%;
+	}
+	
+	/* Footer */
+	.footer__brand {
+		flex-direction: row;
+		justify-content: space-between;
+		gap: 0;
+	}
+
+	.footer__navigation {
+		flex-direction: row;
+		justify-content: space-between;
+	}
+
+	.footer__nav {
+		width: 20%;
+		align-items: flex-start;
+	}
+
 }
-
-
